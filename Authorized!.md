@@ -1,1 +1,1 @@
-You were successfully authorized. 
+You were successfully authorized. You can close this page.
