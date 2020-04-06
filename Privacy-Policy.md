@@ -9,6 +9,7 @@ The bot can access all of the public information of every guild that she is on, 
 When you authorize the bot with oauth2, it gives her access to some additional information on your account.
 
 _Email Address:_ Your discord email address is used to send you email from the \`email\` command. This is to verify that the address belongs to you, and also to protect your privacy by not having to write your email when invoking the command.
+
 _Connections:_ Access to your connections is required to verify that a social media account belongs to you (such as twitter).
 
 _Twitter Write Access:_ If you authenticate with your twitter account, it gives the bot public read and write access over your account. The bot only posts tweets requested on your behalf from the \`tweet\` command.
