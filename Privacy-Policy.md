@@ -17,7 +17,7 @@ _Twitter Write Access:_ If you authenticate with your twitter account, it gives 
 _Joining Servers:_ Any server admin will be able to add you onto their server with the \`add\` command as long as they know your user id or tag. You are always notified when this occurs.
 
 **Deleting Information Collected**\
-Using the commands \`oauth2 revoke\` and \`twitteroauth delete\` to delete your discord and twitter oauth data, respectively. To revoke your twitter token you also need to manually click on "revoke access" in your application settings. To delete all guild data, just remove the bot from your server.
+Use the commands \`oauth2 revoke\` and \`twitteroauth delete\` to delete your discord and twitter oauth data, respectively. To revoke your twitter token you also need to manually click on "revoke access" in your application settings. To delete all guild data, just remove the bot from your server.
 
 _Account Deletion:_ When you delete your account all user-specific settings and oauth2 data on your account is deleted.
 
